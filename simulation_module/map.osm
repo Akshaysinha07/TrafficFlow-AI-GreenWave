@@ -1,0 +1,1756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (3285298 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <bounds minlat="30.6839190" minlon="76.7153620" maxlat="30.6858740" maxlon="76.7177550"/>
+ <node id="1424350915" visible="true" version="5" changeset="36010516" timestamp="2015-12-17T14:43:20Z" user="chandusekharreddy" uid="439726" lat="30.6790120" lon="76.7213285"/>
+ <node id="1424350925" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:22Z" user="Oberaffe" uid="56597" lat="30.6792763" lon="76.7214555"/>
+ <node id="1424351094" visible="true" version="4" changeset="36010516" timestamp="2015-12-17T14:43:20Z" user="chandusekharreddy" uid="439726" lat="30.6820150" lon="76.7188178"/>
+ <node id="1424351096" visible="true" version="7" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6820853" lon="76.7189454"/>
+ <node id="1424351293" visible="true" version="5" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6847823" lon="76.7164760"/>
+ <node id="1424351306" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:30Z" user="Oberaffe" uid="56597" lat="30.6849557" lon="76.7166841"/>
+ <node id="1424351307" visible="true" version="6" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6848717" lon="76.7166344"/>
+ <node id="1424351309" visible="true" version="9" changeset="129643501" timestamp="2022-12-02T12:47:01Z" user="marczoutendijk_repair" uid="2919221" lat="30.6848802" lon="76.7163843"/>
+ <node id="1424351313" visible="true" version="7" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6849677" lon="76.7165393"/>
+ <node id="1424351317" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:46Z" user="chandusekharreddy" uid="439726" lat="30.6850361" lon="76.7166024"/>
+ <node id="1424351322" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:31Z" user="Oberaffe" uid="56597" lat="30.6853193" lon="76.7311029"/>
+ <node id="1424351340" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:31Z" user="Oberaffe" uid="56597" lat="30.6854585" lon="76.7312803"/>
+ <node id="1424351348" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6854446" lon="76.7172919"/>
+ <node id="1424351382" visible="true" version="5" changeset="129643692" timestamp="2022-12-02T12:59:27Z" user="marczoutendijk_repair" uid="2919221" lat="30.6860756" lon="76.7167761"/>
+ <node id="1424351414" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6863557" lon="76.7190149"/>
+ <node id="1424351416" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6863621" lon="76.7188011"/>
+ <node id="1424351417" visible="true" version="5" changeset="129643692" timestamp="2022-12-02T12:59:26Z" user="marczoutendijk_repair" uid="2919221" lat="30.6864998" lon="76.7164124"/>
+ <node id="1424351418" visible="true" version="5" changeset="48591729" timestamp="2017-05-11T13:01:24Z" user="chandusekharreddy" uid="439726" lat="30.6864949" lon="76.7190157"/>
+ <node id="1424351442" visible="true" version="5" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6869267" lon="76.7198921"/>
+ <node id="1424351447" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:34Z" user="Oberaffe" uid="56597" lat="30.6870567" lon="76.7316614"/>
+ <node id="1424351451" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6870217" lon="76.7197936"/>
+ <node id="1424351477" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:34Z" user="Oberaffe" uid="56597" lat="30.6873799" lon="76.7319851"/>
+ <node id="1424351478" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:35Z" user="Oberaffe" uid="56597" lat="30.6873862" lon="76.7143271"/>
+ <node id="1424351480" visible="true" version="4" changeset="67874900" timestamp="2019-03-07T09:23:01Z" user="Holston" uid="9446976" lat="30.6873011" lon="76.7204797"/>
+ <node id="1424351486" visible="true" version="5" changeset="67874900" timestamp="2019-03-07T09:23:01Z" user="Holston" uid="9446976" lat="30.6873971" lon="76.7203859"/>
+ <node id="1424351491" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:35Z" user="Oberaffe" uid="56597" lat="30.6875595" lon="76.7320791"/>
+ <node id="1424351502" visible="true" version="5" changeset="129643692" timestamp="2022-12-02T12:59:23Z" user="marczoutendijk_repair" uid="2919221" lat="30.6877303" lon="76.7153878"/>
+ <node id="1424351520" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:36Z" user="Oberaffe" uid="56597" lat="30.6882195" lon="76.7219567"/>
+ <node id="1424351523" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6881751" lon="76.7218614"/>
+ <node id="1424351525" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6882541" lon="76.7217793"/>
+ <node id="1424351527" visible="true" version="6" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6883910" lon="76.7136734"/>
+ <node id="1424351538" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6884048" lon="76.7220327"/>
+ <node id="1424351540" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:46Z" user="chandusekharreddy" uid="439726" lat="30.6882865" lon="76.7218145"/>
+ <node id="1424351543" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:36Z" user="Oberaffe" uid="56597" lat="30.6884439" lon="76.7220820"/>
+ <node id="1424351546" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6884629" lon="76.7219387"/>
+ <node id="1424351557" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6885690" lon="76.7220967"/>
+ <node id="1424351601" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6896894" lon="76.7226343"/>
+ <node id="1424351603" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:37Z" user="Oberaffe" uid="56597" lat="30.6897862" lon="76.7226823"/>
+ <node id="1424351620" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6897301" lon="76.7225253"/>
+ <node id="1424351629" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6898025" lon="76.7227513"/>
+ <node id="1424351630" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6897949" lon="76.7225412"/>
+ <node id="1424351632" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6898254" lon="76.7226100"/>
+ <node id="1424351639" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6899421" lon="76.7227082"/>
+ <node id="1424351641" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6899818" lon="76.7228578"/>
+ <node id="1424351648" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6901010" lon="76.7232455"/>
+ <node id="1424351671" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6902585" lon="76.7235226"/>
+ <node id="1424351672" visible="true" version="3" changeset="29783477" timestamp="2015-03-27T17:53:26Z" user="chandusekharreddy" uid="439726" lat="30.6902282" lon="76.7118845"/>
+ <node id="1424351681" visible="true" version="3" changeset="29783477" timestamp="2015-03-27T17:53:26Z" user="chandusekharreddy" uid="439726" lat="30.6904155" lon="76.7117429"/>
+ <node id="1424351683" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6903487" lon="76.7234778"/>
+ <node id="1424351715" visible="true" version="4" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6902828" lon="76.7122123"/>
+ <node id="1424351717" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:39Z" user="Oberaffe" uid="56597" lat="30.6909220" lon="76.7245826"/>
+ <node id="1424351722" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:39Z" user="Oberaffe" uid="56597" lat="30.6909534" lon="76.7247757"/>
+ <node id="1424351726" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:39Z" user="Oberaffe" uid="56597" lat="30.6909893" lon="76.7262583"/>
+ <node id="1424351728" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6908934" lon="76.7245950"/>
+ <node id="1424351730" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6909293" lon="76.7246833"/>
+ <node id="1424351736" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6909295" lon="76.7260775"/>
+ <node id="1424351740" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6910013" lon="76.7245564"/>
+ <node id="1424351742" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6909951" lon="76.7263567"/>
+ <node id="1424351743" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6910472" lon="76.7248097"/>
+ <node id="1424351756" visible="true" version="2" changeset="12816755" timestamp="2012-08-22T06:54:40Z" user="Oberaffe" uid="56597" lat="30.6911240" lon="76.7265298"/>
+ <node id="1424351759" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6910325" lon="76.7261423"/>
+ <node id="1424351763" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6910375" lon="76.7245625"/>
+ <node id="1424351766" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6911271" lon="76.7263774"/>
+ <node id="1424351768" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6910698" lon="76.7248883"/>
+ <node id="1424351770" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6910949" lon="76.7262205"/>
+ <node id="1424351797" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6913565" lon="76.7269142"/>
+ <node id="1424351803" visible="true" version="3" changeset="36010633" timestamp="2015-12-17T14:48:44Z" user="chandusekharreddy" uid="439726" lat="30.6914712" lon="76.7270847"/>
+ <node id="1424351811" visible="true" version="4" changeset="36027747" timestamp="2015-12-18T13:18:51Z" user="chandusekharreddy" uid="439726" lat="30.6915583" lon="76.7270054"/>
+ <node id="1424351865" visible="true" version="3" changeset="35260632" timestamp="2015-11-12T13:02:58Z" user="chandusekharreddy" uid="439726" lat="30.6920584" lon="76.7282888"/>
+ <node id="1424352201" visible="true" version="3" changeset="35260632" timestamp="2015-11-12T13:02:58Z" user="chandusekharreddy" uid="439726" lat="30.6922943" lon="76.7282603"/>
+ <node id="1424352204" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6922873" lon="76.7281625"/>
+ <node id="1424352207" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6922971" lon="76.7143221"/>
+ <node id="1424352602" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6954754" lon="76.7194120"/>
+ <node id="1424352920" visible="true" version="3" changeset="35647534" timestamp="2015-11-29T14:48:47Z" user="chandusekharreddy" uid="439726" lat="30.6979937" lon="76.7233743"/>
+ <node id="1834050324" visible="true" version="3" changeset="26455068" timestamp="2014-10-31T07:05:59Z" user="chandusekharreddy" uid="439726" lat="30.6883452" lon="76.7135349"/>
+ <node id="3103290536" visible="true" version="4" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6826036" lon="76.7126831"/>
+ <node id="3421891071" visible="true" version="1" changeset="29783477" timestamp="2015-03-27T17:53:24Z" user="chandusekharreddy" uid="439726" lat="30.6904805" lon="76.7116933"/>
+ <node id="3421891080" visible="true" version="1" changeset="29783477" timestamp="2015-03-27T17:53:24Z" user="chandusekharreddy" uid="439726" lat="30.6907845" lon="76.7114618"/>
+ <node id="3450444881" visible="true" version="2" changeset="139439901" timestamp="2023-08-04T12:36:38Z" user="kavig" uid="19819867" lat="30.6824806" lon="76.7170713"/>
+ <node id="3450447201" visible="true" version="4" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6795790" lon="76.7210573"/>
+ <node id="3896678411" visible="true" version="2" changeset="127401014" timestamp="2022-10-12T08:53:17Z" user="VLD125" uid="9124232" lat="30.6902822" lon="76.7120835"/>
+ <node id="3896678415" visible="true" version="1" changeset="36010633" timestamp="2015-12-17T14:48:41Z" user="chandusekharreddy" uid="439726" lat="30.6910129" lon="76.7121997"/>
+ <node id="3898296348" visible="true" version="1" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6883535" lon="76.7218755"/>
+ <node id="3898296349" visible="true" version="1" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6898945" lon="76.7227132"/>
+ <node id="3898296350" visible="true" version="1" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6910378" lon="76.7246714"/>
+ <node id="3898296351" visible="true" version="1" changeset="36027747" timestamp="2015-12-18T13:18:50Z" user="chandusekharreddy" uid="439726" lat="30.6910656" lon="76.7262638"/>
+ <node id="3898387047" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6839832" lon="76.7178001"/>
+ <node id="3898387048" visible="true" version="7" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846760" lon="76.7171853"/>
+ <node id="3898387051" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6850680" lon="76.7195305"/>
+ <node id="3898387052" visible="true" version="7" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6850877" lon="76.7172757"/>
+ <node id="3898387055" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6862033" lon="76.7190559"/>
+ <node id="3898408959" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6808693" lon="76.7195892"/>
+ <node id="3898408960" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6821884" lon="76.7191087"/>
+ <node id="3898408961" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6830255" lon="76.7177720"/>
+ <node id="3898408962" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6843974" lon="76.7170278"/>
+ <node id="3898408963" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6844730" lon="76.7171511"/>
+ <node id="3898409161" visible="true" version="4" changeset="154886550" timestamp="2024-08-06T10:30:31Z" user="akshayola" uid="19294215" lat="30.6793599" lon="76.7208313"/>
+ <node id="3898409163" visible="true" version="1" changeset="36028727" timestamp="2015-12-18T14:15:12Z" user="chandusekharreddy" uid="439726" lat="30.6840802" lon="76.7170702"/>
+ <node id="3898409164" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6845855" lon="76.7170548"/>
+ <node id="3898409165" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6851940" lon="76.7171514"/>
+ <node id="3898409460" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6841159" lon="76.7168477"/>
+ <node id="3898410057" visible="true" version="1" changeset="36028727" timestamp="2015-12-18T14:15:15Z" user="chandusekharreddy" uid="439726" lat="30.6843013" lon="76.7156950"/>
+ <node id="4679179104" visible="true" version="3" changeset="87014202" timestamp="2020-06-23T06:27:39Z" user="Pragun Nanda" uid="11385366" lat="30.6848334" lon="76.7178893"/>
+ <node id="4679179105" visible="true" version="3" changeset="87014202" timestamp="2020-06-23T06:27:39Z" user="Pragun Nanda" uid="11385366" lat="30.6846944" lon="76.7176534"/>
+ <node id="4679179106" visible="true" version="3" changeset="87014202" timestamp="2020-06-23T06:27:39Z" user="Pragun Nanda" uid="11385366" lat="30.6845320" lon="76.7177990"/>
+ <node id="4679179107" visible="true" version="3" changeset="87014202" timestamp="2020-06-23T06:27:39Z" user="Pragun Nanda" uid="11385366" lat="30.6846685" lon="76.7180231"/>
+ <node id="4679197243" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6849618" lon="76.7178415"/>
+ <node id="4679197244" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6851619" lon="76.7176689"/>
+ <node id="4679197245" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6852786" lon="76.7178519"/>
+ <node id="4679197246" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6850785" lon="76.7180246"/>
+ <node id="4679197247" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6851590" lon="76.7176181"/>
+ <node id="4679197248" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6850839" lon="76.7174988"/>
+ <node id="4679197249" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6848589" lon="76.7176905"/>
+ <node id="4679197250" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6849340" lon="76.7178097"/>
+ <node id="4679197251" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6850638" lon="76.7174695"/>
+ <node id="4679197252" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6849798" lon="76.7173333"/>
+ <node id="4679197253" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6847511" lon="76.7175239"/>
+ <node id="4679197254" visible="true" version="2" changeset="48591577" timestamp="2017-05-11T12:56:23Z" user="chandusekharreddy" uid="439726" lat="30.6848350" lon="76.7176602"/>
+ <node id="4679197255" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6844329" lon="76.7174990"/>
+ <node id="4679197256" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6845757" lon="76.7177229"/>
+ <node id="4679197257" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6843921" lon="76.7178828"/>
+ <node id="4679197258" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6842546" lon="76.7176464"/>
+ <node id="4679197267" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6843199" lon="76.7179166"/>
+ <node id="4679197268" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6841923" lon="76.7177145"/>
+ <node id="4679197269" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6840466" lon="76.7178445"/>
+ <node id="4679197270" visible="true" version="3" changeset="87012057" timestamp="2020-06-23T05:49:48Z" user="Pragun Nanda" uid="11385366" lat="30.6841688" lon="76.7180455"/>
+ <node id="4679197410" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6855813" lon="76.7196599"/>
+ <node id="4822027694" visible="true" version="3" changeset="150377862" timestamp="2024-04-23T06:48:11Z" user="olarumankhan" uid="19619725" lat="30.6881749" lon="76.7134775"/>
+ <node id="4822027705" visible="true" version="2" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6855471" lon="76.7156892"/>
+ <node id="4822027706" visible="true" version="2" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6854794" lon="76.7157375"/>
+ <node id="4822027707" visible="true" version="2" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6853355" lon="76.7157443"/>
+ <node id="4822027708" visible="true" version="1" changeset="48216718" timestamp="2017-04-28T05:58:12Z" user="Ranjana Devanand" uid="5252054" lat="30.6852229" lon="76.7157309"/>
+ <node id="4822027709" visible="true" version="1" changeset="48216718" timestamp="2017-04-28T05:58:12Z" user="Ranjana Devanand" uid="5252054" lat="30.6849992" lon="76.7156952"/>
+ <node id="4822027710" visible="true" version="1" changeset="48216718" timestamp="2017-04-28T05:58:12Z" user="Ranjana Devanand" uid="5252054" lat="30.6846418" lon="76.7156519"/>
+ <node id="4822027711" visible="true" version="1" changeset="48216718" timestamp="2017-04-28T05:58:12Z" user="Ranjana Devanand" uid="5252054" lat="30.6845036" lon="76.7156391"/>
+ <node id="4822027712" visible="true" version="1" changeset="48216718" timestamp="2017-04-28T05:58:12Z" user="Ranjana Devanand" uid="5252054" lat="30.6844113" lon="76.7156273"/>
+ <node id="4822027714" visible="true" version="1" changeset="48216718" timestamp="2017-04-28T05:58:12Z" user="Ranjana Devanand" uid="5252054" lat="30.6859363" lon="76.7155173"/>
+ <node id="4822041523" visible="true" version="1" changeset="48216825" timestamp="2017-04-28T06:04:04Z" user="Ranjana Devanand" uid="5252054" lat="30.6900448" lon="76.7120452"/>
+ <node id="4822053236" visible="true" version="1" changeset="48216973" timestamp="2017-04-28T06:12:40Z" user="Ranjana Devanand" uid="5252054" lat="30.6838175" lon="76.7172925"/>
+ <node id="4822053237" visible="true" version="1" changeset="48216973" timestamp="2017-04-28T06:12:40Z" user="Ranjana Devanand" uid="5252054" lat="30.6836616" lon="76.7172328"/>
+ <node id="4822053238" visible="true" version="1" changeset="48216973" timestamp="2017-04-28T06:12:40Z" user="Ranjana Devanand" uid="5252054" lat="30.6800151" lon="76.7202943"/>
+ <node id="4822053239" visible="true" version="1" changeset="48216973" timestamp="2017-04-28T06:12:40Z" user="Ranjana Devanand" uid="5252054" lat="30.6799610" lon="76.7205350"/>
+ <node id="4830767489" visible="true" version="1" changeset="48332900" timestamp="2017-05-02T11:48:09Z" user="Ranjana Devanand" uid="5252054" lat="30.6895306" lon="76.7127175"/>
+ <node id="4830767498" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:50Z" user="marczoutendijk_repair" uid="2919221" lat="30.6856269" lon="76.7161748"/>
+ <node id="4830767500" visible="true" version="4" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6854172" lon="76.7161753"/>
+ <node id="4830787385" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6821481" lon="76.7188934"/>
+ <node id="4832364525" visible="true" version="1" changeset="48358294" timestamp="2017-05-03T08:35:13Z" user="Ranjana Devanand" uid="5252054" lat="30.6814348" lon="76.7191126"/>
+ <node id="4832393925" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:10Z" user="Ranjana Devanand" uid="5252054" lat="30.6841398" lon="76.7151823"/>
+ <node id="4832393950" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6832749" lon="76.7137752"/>
+ <node id="4832393951" visible="true" version="2" changeset="66699297" timestamp="2019-01-28T09:21:12Z" user="Pramodh Reddy R" uid="8785994" lat="30.6833085" lon="76.7138268"/>
+ <node id="4832393952" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6832004" lon="76.7139306"/>
+ <node id="4832393953" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6842573" lon="76.7156245"/>
+ <node id="4832393954" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6843523" lon="76.7155306"/>
+ <node id="4832393955" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6840382" lon="76.7152733"/>
+ <node id="4832393956" visible="true" version="1" changeset="48358964" timestamp="2017-05-03T08:57:11Z" user="Ranjana Devanand" uid="5252054" lat="30.6836475" lon="76.7143814"/>
+ <node id="4832393957" visible="true" version="2" changeset="127403890" timestamp="2022-10-12T09:42:43Z" user="VLD135" uid="10352928" lat="30.6834997" lon="76.7144206"/>
+ <node id="4834023385" visible="true" version="1" changeset="48384558" timestamp="2017-05-04T06:45:41Z" user="Ranjana Devanand" uid="5252054" lat="30.6912605" lon="76.7265717"/>
+ <node id="4834023387" visible="true" version="1" changeset="48384558" timestamp="2017-05-04T06:45:41Z" user="Ranjana Devanand" uid="5252054" lat="30.6918851" lon="76.7275627"/>
+ <node id="4834023388" visible="true" version="1" changeset="48384558" timestamp="2017-05-04T06:45:41Z" user="Ranjana Devanand" uid="5252054" lat="30.6920814" lon="76.7278972"/>
+ <node id="4834073768" visible="true" version="3" changeset="129643692" timestamp="2022-12-02T13:46:49Z" user="marczoutendijk_repair" uid="2919221" lat="30.6866189" lon="76.7189077"/>
+ <node id="4834073769" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:46Z" user="marczoutendijk_repair" uid="2919221" lat="30.6865507" lon="76.7187981"/>
+ <node id="4834073770" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:45Z" user="marczoutendijk_repair" uid="2919221" lat="30.6864435" lon="76.7186259"/>
+ <node id="4834073771" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:44Z" user="marczoutendijk_repair" uid="2919221" lat="30.6863519" lon="76.7184786"/>
+ <node id="4834073772" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:44Z" user="marczoutendijk_repair" uid="2919221" lat="30.6862648" lon="76.7183386"/>
+ <node id="4834073773" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:43Z" user="marczoutendijk_repair" uid="2919221" lat="30.6861692" lon="76.7181849"/>
+ <node id="4834073774" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:43Z" user="marczoutendijk_repair" uid="2919221" lat="30.6860783" lon="76.7180388"/>
+ <node id="4834073775" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:42Z" user="marczoutendijk_repair" uid="2919221" lat="30.6859750" lon="76.7178728"/>
+ <node id="4834073776" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:41Z" user="marczoutendijk_repair" uid="2919221" lat="30.6858143" lon="76.7176146"/>
+ <node id="4834073777" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:41Z" user="marczoutendijk_repair" uid="2919221" lat="30.6856835" lon="76.7174044"/>
+ <node id="4834073778" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:05:40Z" user="marczoutendijk_repair" uid="2919221" lat="30.6856179" lon="76.7172989"/>
+ <node id="4834073779" visible="true" version="3" changeset="129643692" timestamp="2022-12-02T13:46:49Z" user="marczoutendijk_repair" uid="2919221" lat="30.6855564" lon="76.7172001"/>
+ <node id="6241227796" visible="true" version="2" changeset="127401488" timestamp="2022-10-12T09:00:10Z" user="VLD125" uid="9124232" lat="30.6827216" lon="76.7128837"/>
+ <node id="6322612778" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6861937" lon="76.7191485"/>
+ <node id="6322612779" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6862133" lon="76.7190936"/>
+ <node id="6324521541" visible="true" version="4" changeset="154892721" timestamp="2024-08-06T13:05:26Z" user="manojkiccha" uid="19294160" lat="30.6800801" lon="76.7206370"/>
+ <node id="6329877436" visible="true" version="7" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6850425" lon="76.7181200"/>
+ <node id="6329877437" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6845573" lon="76.7172839"/>
+ <node id="6329877438" visible="true" version="6" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6844580" lon="76.7185628"/>
+ <node id="6329877441" visible="true" version="8" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6843305" lon="76.7183576"/>
+ <node id="6329877442" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6847436" lon="76.7189850"/>
+ <node id="6329877445" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846131" lon="76.7187857"/>
+ <node id="6329877446" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6850052" lon="76.7194286"/>
+ <node id="6329877449" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6848806" lon="76.7192149"/>
+ <node id="6329877450" visible="true" version="2" changeset="87014202" timestamp="2020-06-23T06:27:39Z" user="Pragun Nanda" uid="11385366" lat="30.6859447" lon="76.7186432"/>
+ <node id="6329877454" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6858858" lon="76.7194102"/>
+ <node id="6330035242" visible="true" version="3" changeset="127403890" timestamp="2022-10-12T09:42:43Z" user="VLD135" uid="10352928" lat="30.6833692" lon="76.7145105"/>
+ <node id="6330035248" visible="true" version="1" changeset="68008308" timestamp="2019-03-11T04:15:06Z" user="gowtham@gis" uid="9086408" lat="30.6828985" lon="76.7167293"/>
+ <node id="6330035262" visible="true" version="1" changeset="68008308" timestamp="2019-03-11T04:15:06Z" user="gowtham@gis" uid="9086408" lat="30.6836270" lon="76.7161140"/>
+ <node id="6330035263" visible="true" version="3" changeset="127401488" timestamp="2022-10-12T09:00:10Z" user="VLD125" uid="9124232" lat="30.6824835" lon="76.7130824"/>
+ <node id="6330035264" visible="true" version="1" changeset="68008308" timestamp="2019-03-11T04:15:06Z" user="gowtham@gis" uid="9086408" lat="30.6825897" lon="76.7169902"/>
+ <node id="6330035265" visible="true" version="3" changeset="127445000" timestamp="2022-10-13T04:22:31Z" user="VLD252" uid="10979432" lat="30.6840959" lon="76.7156957"/>
+ <node id="6330035266" visible="true" version="1" changeset="68008308" timestamp="2019-03-11T04:15:06Z" user="gowtham@gis" uid="9086408" lat="30.6840948" lon="76.7156665"/>
+ <node id="6330035267" visible="true" version="1" changeset="68008308" timestamp="2019-03-11T04:15:06Z" user="gowtham@gis" uid="9086408" lat="30.6839195" lon="76.7153862"/>
+ <node id="6499448629" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6850586" lon="76.7164642">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="6499448630" visible="true" version="1" changeset="70607945" timestamp="2019-05-25T09:57:41Z" user="contrapunctus" uid="4685130" lat="30.6846255" lon="76.7166087">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="6499448632" visible="true" version="3" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6849715" lon="76.7167945">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="6499448634" visible="true" version="1" changeset="70607945" timestamp="2019-05-25T09:57:41Z" user="contrapunctus" uid="4685130" lat="30.6847973" lon="76.7162504">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="6876720557" visible="true" version="2" changeset="127401488" timestamp="2022-10-12T09:00:10Z" user="VLD125" uid="9124232" lat="30.6826116" lon="76.7129801"/>
+ <node id="7645150276" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6841600" lon="76.7180833"/>
+ <node id="7645150278" visible="true" version="7" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6845046" lon="76.7178052"/>
+ <node id="7645150280" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6843669" lon="76.7179242"/>
+ <node id="7645150281" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6841823" lon="76.7176367"/>
+ <node id="7645155193" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6857698" lon="76.7195058"/>
+ <node id="7645249319" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6858060" lon="76.7184219"/>
+ <node id="7645249324" visible="true" version="6" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6853949" lon="76.7177631"/>
+ <node id="7645249325" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6856717" lon="76.7182077"/>
+ <node id="7645249326" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6848933" lon="76.7178694"/>
+ <node id="7645249327" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6847266" lon="76.7175916"/>
+ <node id="7645249328" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846072" lon="76.7177042"/>
+ <node id="7645249329" visible="true" version="6" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6844261" lon="76.7174034"/>
+ <node id="7690864688" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6860849" lon="76.7188668"/>
+ <node id="7690864691" visible="true" version="1" changeset="87640527" timestamp="2020-07-07T08:14:04Z" user="casio97" uid="11454751" lat="30.6853655" lon="76.7177526"/>
+ <node id="7690864692" visible="true" version="1" changeset="87640527" timestamp="2020-07-07T08:14:04Z" user="casio97" uid="11454751" lat="30.6850749" lon="76.7172993"/>
+ <node id="7690864693" visible="true" version="4" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6847447" lon="76.7171924"/>
+ <node id="7690864694" visible="true" version="2" changeset="87640725" timestamp="2020-07-07T08:17:48Z" user="casio97" uid="11454751" lat="30.6846839" lon="76.7172336"/>
+ <node id="7690864695" visible="true" version="2" changeset="87640725" timestamp="2020-07-07T08:17:48Z" user="casio97" uid="11454751" lat="30.6848097" lon="76.7174562"/>
+ <node id="7690864696" visible="true" version="1" changeset="87640527" timestamp="2020-07-07T08:14:04Z" user="casio97" uid="11454751" lat="30.6849896" lon="76.7173127"/>
+ <node id="7690864697" visible="true" version="1" changeset="87640527" timestamp="2020-07-07T08:14:04Z" user="casio97" uid="11454751" lat="30.6852871" lon="76.7178250"/>
+ <node id="9466514888" visible="true" version="1" changeset="116875614" timestamp="2022-02-01T16:26:55Z" user="Oberaffe" uid="56597" lat="30.6715427" lon="76.7095283"/>
+ <node id="9709085128" visible="true" version="1" changeset="120458834" timestamp="2022-05-02T12:16:48Z" user="Jai Vaishnavi" uid="14291084" lat="30.6852920" lon="76.7170511"/>
+ <node id="9709085129" visible="true" version="4" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6853492" lon="76.7167766"/>
+ <node id="9709085130" visible="true" version="4" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6853999" lon="76.7165430"/>
+ <node id="9709085131" visible="true" version="4" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915" lat="30.6855046" lon="76.7161018"/>
+ <node id="9709085176" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6829508" lon="76.7184554"/>
+ <node id="9897257139" visible="true" version="3" changeset="127393076" timestamp="2022-10-12T05:42:27Z" user="VLD125" uid="9124232" lat="30.6732936" lon="76.7079422"/>
+ <node id="10091704218" visible="true" version="1" changeset="127345688" timestamp="2022-10-11T08:56:20Z" user="VLD125" uid="9124232" lat="30.6813045" lon="76.7192224"/>
+ <node id="10092104980" visible="true" version="3" changeset="129392921" timestamp="2022-11-26T08:33:10Z" user="marczoutendijk_repair" uid="2919221" lat="30.6790108" lon="76.7213369"/>
+ <node id="10092292047" visible="true" version="1" changeset="127362788" timestamp="2022-10-11T14:07:20Z" user="VLD139" uid="10571129" lat="30.6795600" lon="76.7208735"/>
+ <node id="10094467859" visible="true" version="1" changeset="127393632" timestamp="2022-10-12T05:58:36Z" user="VLD125" uid="9124232" lat="30.6773024" lon="76.7045966"/>
+ <node id="10094754992" visible="true" version="1" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6854152" lon="76.7157499"/>
+ <node id="10094754996" visible="true" version="1" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6878513" lon="76.7141275"/>
+ <node id="10094755000" visible="true" version="2" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062" lat="30.6855245" lon="76.7162556"/>
+ <node id="10094755001" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846863" lon="76.7170463"/>
+ <node id="10094755002" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846359" lon="76.7170377"/>
+ <node id="10094755003" visible="true" version="1" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6847008" lon="76.7172141"/>
+ <node id="10094755004" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846408" lon="76.7172001"/>
+ <node id="10094755005" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6847071" lon="76.7171863"/>
+ <node id="10094809120" visible="true" version="1" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232" lat="30.6840713" lon="76.7157404"/>
+ <node id="10096697827" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6862100" lon="76.7191264"/>
+ <node id="10096697828" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6850749" lon="76.7172678"/>
+ <node id="10096697829" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6851007" lon="76.7172888"/>
+ <node id="10096760296" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6839895" lon="76.7177935"/>
+ <node id="10096760297" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6839860" lon="76.7178184"/>
+ <node id="10096760298" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6839823" lon="76.7178096"/>
+ <node id="10096760299" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915" lat="30.6846091" lon="76.7170426"/>
+ <node id="10096760300" visible="true" version="1" changeset="127445000" timestamp="2022-10-13T04:22:31Z" user="VLD252" uid="10979432" lat="30.6840894" lon="76.7157198"/>
+ <node id="10097406450" visible="true" version="1" changeset="127459596" timestamp="2022-10-13T09:57:42Z" user="VLD252" uid="10979432" lat="30.6832467" lon="76.7164352"/>
+ <node id="10226937851" visible="true" version="1" changeset="129544263" timestamp="2022-11-30T04:59:59Z" user="Manithak" uid="10516176" lat="30.6859612" lon="76.7153409"/>
+ <node id="10226937852" visible="true" version="1" changeset="129544263" timestamp="2022-11-30T04:59:59Z" user="Manithak" uid="10516176" lat="30.6856742" lon="76.7157324"/>
+ <node id="11708032768" visible="true" version="1" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062" lat="30.6854817" lon="76.7161985"/>
+ <node id="11708052569" visible="true" version="1" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062" lat="30.6859894" lon="76.7156939"/>
+ <node id="11708052572" visible="true" version="1" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062" lat="30.6860736" lon="76.7158074"/>
+ <node id="12095026891" visible="true" version="1" changeset="154886550" timestamp="2024-08-06T10:30:31Z" user="akshayola" uid="19294215" lat="30.6790240" lon="76.7213258"/>
+ <node id="12095253810" visible="true" version="1" changeset="154892721" timestamp="2024-08-06T13:05:26Z" user="manojkiccha" uid="19294160" lat="30.6801310" lon="76.7205943"/>
+ <node id="12377642695" visible="true" version="1" changeset="159641933" timestamp="2024-11-27T04:40:00Z" user="kunalchhapre" uid="19795114" lat="30.6917166" lon="76.7272753"/>
+ <way id="129020021" visible="true" version="1" changeset="9220999" timestamp="2011-09-05T19:18:08Z" user="Oberaffe" uid="56597">
+  <nd ref="1424350925"/>
+  <nd ref="1424351306"/>
+  <nd ref="1424351520"/>
+  <nd ref="1424351543"/>
+  <nd ref="1424351603"/>
+  <nd ref="1424351717"/>
+  <nd ref="1424351722"/>
+  <nd ref="1424351726"/>
+  <nd ref="1424351756"/>
+  <nd ref="1424351865"/>
+  <nd ref="1424351491"/>
+  <nd ref="1424351477"/>
+  <nd ref="1424351447"/>
+  <nd ref="1424351340"/>
+  <nd ref="1424351322"/>
+  <nd ref="1424350925"/>
+  <tag k="landuse" v="residential"/>
+  <tag k="name" v="Sector 68"/>
+ </way>
+ <way id="129020024" visible="true" version="2" changeset="36010633" timestamp="2015-12-17T14:48:43Z" user="chandusekharreddy" uid="439726">
+  <nd ref="1424351317"/>
+  <nd ref="1424351540"/>
+  <nd ref="1424351630"/>
+  <nd ref="1424351639"/>
+  <nd ref="1424351763"/>
+  <nd ref="1424351768"/>
+  <nd ref="1424351770"/>
+  <nd ref="1424352204"/>
+  <nd ref="1424352920"/>
+  <nd ref="1424352602"/>
+  <nd ref="1424352207"/>
+  <nd ref="3896678415"/>
+  <nd ref="1424351715"/>
+  <nd ref="1424351317"/>
+  <tag k="landuse" v="residential"/>
+  <tag k="name" v="Sector 69"/>
+ </way>
+ <way id="129020044" visible="true" version="23" changeset="142769609" timestamp="2023-10-18T15:39:01Z" user="JediPro" uid="466638">
+  <nd ref="1424351309"/>
+  <nd ref="10226937852"/>
+  <nd ref="4822027714"/>
+  <nd ref="1424351478"/>
+  <nd ref="1834050324"/>
+  <nd ref="4822041523"/>
+  <nd ref="1424351672"/>
+  <nd ref="1424351681"/>
+  <nd ref="3421891071"/>
+  <nd ref="3421891080"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="129020217" visible="true" version="13" changeset="159641933" timestamp="2024-11-27T04:40:00Z" user="kunalchhapre" uid="19795114">
+  <nd ref="9709085128"/>
+  <nd ref="1424351348"/>
+  <nd ref="1424351416"/>
+  <nd ref="1424351418"/>
+  <nd ref="1424351451"/>
+  <nd ref="1424351486"/>
+  <nd ref="1424351525"/>
+  <nd ref="3898296348"/>
+  <nd ref="1424351546"/>
+  <nd ref="1424351620"/>
+  <nd ref="1424351632"/>
+  <nd ref="3898296349"/>
+  <nd ref="1424351641"/>
+  <nd ref="1424351683"/>
+  <nd ref="1424351740"/>
+  <nd ref="3898296350"/>
+  <nd ref="1424351743"/>
+  <nd ref="1424351759"/>
+  <nd ref="3898296351"/>
+  <nd ref="1424351766"/>
+  <nd ref="4834023385"/>
+  <nd ref="1424351811"/>
+  <nd ref="12377642695"/>
+  <nd ref="4834023387"/>
+  <nd ref="4834023388"/>
+  <nd ref="1424352201"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="129020380" visible="true" version="5" changeset="148415517" timestamp="2024-03-09T10:20:59Z" user="matirmaps" uid="19831062">
+  <nd ref="1424351502"/>
+  <nd ref="1424351417"/>
+  <nd ref="1424351382"/>
+  <nd ref="4834073779"/>
+  <tag k="highway" v="residential"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="386495610" visible="true" version="15" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="3898387051"/>
+  <nd ref="6329877446"/>
+  <nd ref="6329877449"/>
+  <nd ref="6329877442"/>
+  <nd ref="6329877445"/>
+  <nd ref="6329877438"/>
+  <nd ref="6329877441"/>
+  <nd ref="7645150276"/>
+  <nd ref="10096760297"/>
+  <nd ref="10096760298"/>
+  <nd ref="3898387047"/>
+  <nd ref="10096760296"/>
+  <nd ref="7645150281"/>
+  <nd ref="7645249329"/>
+  <nd ref="6329877437"/>
+  <nd ref="10094755004"/>
+  <nd ref="3898387048"/>
+  <nd ref="10094755005"/>
+  <nd ref="7690864693"/>
+  <nd ref="10096697828"/>
+  <nd ref="3898387052"/>
+  <nd ref="10096697829"/>
+  <nd ref="7645249324"/>
+  <nd ref="7645249325"/>
+  <nd ref="7645249319"/>
+  <nd ref="6329877450"/>
+  <nd ref="7690864688"/>
+  <nd ref="3898387055"/>
+  <nd ref="6322612779"/>
+  <nd ref="10096697827"/>
+  <nd ref="6322612778"/>
+  <nd ref="6329877454"/>
+  <nd ref="7645155193"/>
+  <nd ref="4679197410"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="386496668" visible="true" version="8" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="3898408962"/>
+  <nd ref="3898408963"/>
+  <tag k="highway" v="primary_link"/>
+ </way>
+ <way id="386496676" visible="true" version="6" changeset="129380603" timestamp="2022-11-25T19:27:14Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="3898409163"/>
+  <nd ref="3898409460"/>
+  <nd ref="3898410057"/>
+  <tag k="highway" v="primary_link"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="386496733" visible="true" version="12" changeset="150343206" timestamp="2024-04-22T11:56:54Z" user="olarumankhan" uid="19619725">
+  <nd ref="3898409165"/>
+  <nd ref="10094755001"/>
+  <nd ref="10094755002"/>
+  <nd ref="10096760299"/>
+  <nd ref="3898409164"/>
+  <nd ref="3898408963"/>
+  <nd ref="9709085176"/>
+  <nd ref="3898408960"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="386496752" visible="true" version="11" changeset="154886550" timestamp="2024-08-06T10:30:31Z" user="akshayola" uid="19294215">
+  <nd ref="3898409161"/>
+  <nd ref="4822053238"/>
+  <nd ref="3898408959"/>
+  <nd ref="10091704218"/>
+  <nd ref="4832364525"/>
+  <nd ref="3898408961"/>
+  <nd ref="4822053237"/>
+  <nd ref="3898409460"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="473885058" visible="true" version="1" changeset="45984878" timestamp="2017-02-10T21:31:42Z" user="Dexter169" uid="5260880">
+  <nd ref="4679179104"/>
+  <nd ref="4679179105"/>
+  <nd ref="4679179106"/>
+  <nd ref="4679179107"/>
+  <nd ref="4679179104"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="473887698" visible="true" version="1" changeset="45985107" timestamp="2017-02-10T21:44:26Z" user="Dexter169" uid="5260880">
+  <nd ref="4679197243"/>
+  <nd ref="4679197244"/>
+  <nd ref="4679197245"/>
+  <nd ref="4679197246"/>
+  <nd ref="4679197243"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="473887699" visible="true" version="1" changeset="45985107" timestamp="2017-02-10T21:44:26Z" user="Dexter169" uid="5260880">
+  <nd ref="4679197247"/>
+  <nd ref="4679197248"/>
+  <nd ref="4679197249"/>
+  <nd ref="4679197250"/>
+  <nd ref="4679197247"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="473887701" visible="true" version="1" changeset="45985107" timestamp="2017-02-10T21:44:26Z" user="Dexter169" uid="5260880">
+  <nd ref="4679197251"/>
+  <nd ref="4679197252"/>
+  <nd ref="4679197253"/>
+  <nd ref="4679197254"/>
+  <nd ref="4679197251"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="473887703" visible="true" version="1" changeset="45985107" timestamp="2017-02-10T21:44:26Z" user="Dexter169" uid="5260880">
+  <nd ref="4679197255"/>
+  <nd ref="4679197256"/>
+  <nd ref="4679197257"/>
+  <nd ref="4679197258"/>
+  <nd ref="4679197255"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="473887707" visible="true" version="1" changeset="45985107" timestamp="2017-02-10T21:44:26Z" user="Dexter169" uid="5260880">
+  <nd ref="4679197267"/>
+  <nd ref="4679197268"/>
+  <nd ref="4679197269"/>
+  <nd ref="4679197270"/>
+  <nd ref="4679197267"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="490008366" visible="true" version="6" changeset="129544263" timestamp="2022-11-30T04:59:59Z" user="Manithak" uid="10516176">
+  <nd ref="4822027712"/>
+  <nd ref="4822027711"/>
+  <nd ref="4822027710"/>
+  <nd ref="4822027709"/>
+  <nd ref="4822027708"/>
+  <nd ref="4822027707"/>
+  <nd ref="10094754992"/>
+  <nd ref="4822027706"/>
+  <nd ref="4822027705"/>
+  <nd ref="10226937851"/>
+  <nd ref="4822027694"/>
+  <tag k="highway" v="residential"/>
+  <tag k="oneway" v="no"/>
+ </way>
+ <way id="491268269" visible="true" version="4" changeset="129643692" timestamp="2022-12-02T13:55:40Z" user="marczoutendijk_repair" uid="2919221">
+  <nd ref="4834073768"/>
+  <nd ref="4834073769"/>
+  <nd ref="4834073770"/>
+  <nd ref="4834073771"/>
+  <nd ref="4834073772"/>
+  <nd ref="4834073773"/>
+  <nd ref="4834073774"/>
+  <nd ref="4834073775"/>
+  <nd ref="4834073776"/>
+  <nd ref="4834073777"/>
+  <nd ref="4834073778"/>
+  <nd ref="4834073779"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="576509526" visible="true" version="11" changeset="150385767" timestamp="2024-04-23T09:54:23Z" user="olarumankhan" uid="19619725">
+  <nd ref="1424351803"/>
+  <nd ref="1424351797"/>
+  <nd ref="1424351742"/>
+  <nd ref="1424351736"/>
+  <nd ref="1424351730"/>
+  <nd ref="1424351728"/>
+  <nd ref="1424351671"/>
+  <nd ref="1424351648"/>
+  <nd ref="1424351629"/>
+  <nd ref="1424351601"/>
+  <nd ref="1424351557"/>
+  <nd ref="1424351538"/>
+  <nd ref="1424351523"/>
+  <nd ref="1424351480"/>
+  <nd ref="1424351442"/>
+  <nd ref="1424351414"/>
+  <nd ref="3898409165"/>
+  <nd ref="6499448632"/>
+  <nd ref="1424351307"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="675899633" visible="true" version="7" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="6329877437"/>
+  <nd ref="7645249327"/>
+  <nd ref="7645249326"/>
+  <nd ref="6329877436"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="675914956" visible="true" version="1" changeset="68008308" timestamp="2019-03-11T04:15:06Z" user="gowtham@gis" uid="9086408">
+  <nd ref="6330035267"/>
+  <nd ref="4832393955"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="675914967" visible="true" version="4" changeset="127459596" timestamp="2022-10-13T09:57:42Z" user="VLD252" uid="10979432">
+  <nd ref="6330035263"/>
+  <nd ref="6330035242"/>
+  <nd ref="6330035267"/>
+  <nd ref="6330035266"/>
+  <nd ref="6330035265"/>
+  <nd ref="10096760300"/>
+  <nd ref="10094809120"/>
+  <nd ref="6330035262"/>
+  <nd ref="10097406450"/>
+  <nd ref="6330035248"/>
+  <nd ref="6330035264"/>
+  <nd ref="3450444881"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="732509609" visible="true" version="4" changeset="127393632" timestamp="2022-10-12T05:58:36Z" user="VLD125" uid="9124232">
+  <nd ref="10094467859"/>
+  <nd ref="1424351293"/>
+  <nd ref="1424350915"/>
+  <nd ref="9466514888"/>
+  <nd ref="9897257139"/>
+  <nd ref="10094467859"/>
+  <tag k="landuse" v="residential"/>
+  <tag k="name" v="Sector 79"/>
+ </way>
+ <way id="818651376" visible="true" version="3" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="7645150280"/>
+  <nd ref="7645150281"/>
+  <tag k="highway" v="footway"/>
+  <tag k="horse" v="no"/>
+  <tag k="width" v="2"/>
+ </way>
+ <way id="818664270" visible="true" version="6" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="7645249327"/>
+  <nd ref="7645249328"/>
+  <nd ref="7645249329"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="818664271" visible="true" version="5" changeset="129418187" timestamp="2022-11-26T23:11:52Z" user="Soshal Distan Singh" uid="11327915">
+  <nd ref="7645150278"/>
+  <nd ref="7645249328"/>
+  <tag k="highway" v="footway"/>
+ </way>
+ <way id="823729660" visible="true" version="2" changeset="127400655" timestamp="2022-10-12T08:48:07Z" user="VLD125" uid="9124232">
+  <nd ref="7690864691"/>
+  <nd ref="7690864692"/>
+  <nd ref="10094755003"/>
+  <nd ref="7690864694"/>
+  <nd ref="7690864695"/>
+  <nd ref="7690864696"/>
+  <nd ref="7690864697"/>
+  <nd ref="7690864691"/>
+  <tag k="leisure" v="park"/>
+  <tag k="name" v="Local Park 8"/>
+ </way>
+ <way id="1056614841" visible="true" version="5" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062">
+  <nd ref="9709085128"/>
+  <nd ref="9709085129"/>
+  <nd ref="9709085130"/>
+  <nd ref="11708032768"/>
+  <nd ref="9709085131"/>
+  <tag k="highway" v="primary_link"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="maxar"/>
+ </way>
+ <way id="1118222610" visible="true" version="1" changeset="129544263" timestamp="2022-11-30T04:59:59Z" user="Manithak" uid="10516176">
+  <nd ref="4822027706"/>
+  <nd ref="10226937852"/>
+  <tag k="highway" v="residential"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="1215822552" visible="true" version="2" changeset="142769609" timestamp="2023-10-18T15:39:01Z" user="JediPro" uid="466638">
+  <nd ref="3103290536"/>
+  <nd ref="6241227796"/>
+  <nd ref="4832393950"/>
+  <nd ref="4832393951"/>
+  <nd ref="4832393956"/>
+  <nd ref="4832393925"/>
+  <nd ref="4832393954"/>
+  <nd ref="4822027712"/>
+  <nd ref="6499448634"/>
+  <nd ref="1424351309"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1215822553" visible="true" version="3" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062">
+  <nd ref="3896678411"/>
+  <nd ref="4830767489"/>
+  <nd ref="1424351527"/>
+  <nd ref="10094754996"/>
+  <nd ref="11708052569"/>
+  <nd ref="9709085131"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1215822554" visible="true" version="2" changeset="154886550" timestamp="2024-08-06T10:30:31Z" user="akshayola" uid="19294215">
+  <nd ref="10092104980"/>
+  <nd ref="12095026891"/>
+  <nd ref="10092292047"/>
+  <nd ref="4822053239"/>
+  <nd ref="1424351094"/>
+  <nd ref="4822053236"/>
+  <nd ref="3898409163"/>
+  <nd ref="6499448630"/>
+  <nd ref="1424351293"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1216496539" visible="true" version="2" changeset="154892721" timestamp="2024-08-06T13:05:26Z" user="manojkiccha" uid="19294160">
+  <nd ref="1424351307"/>
+  <nd ref="3898408962"/>
+  <nd ref="4830787385"/>
+  <nd ref="1424351096"/>
+  <nd ref="12095253810"/>
+  <nd ref="6324521541"/>
+  <nd ref="3450447201"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1216496540" visible="true" version="1" changeset="142762258" timestamp="2023-10-18T12:48:09Z" user="JediPro" uid="466638">
+  <nd ref="9709085131"/>
+  <nd ref="4830767500"/>
+  <nd ref="6499448629"/>
+  <nd ref="1424351313"/>
+  <nd ref="1424351307"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1216496541" visible="true" version="1" changeset="142762258" timestamp="2023-10-18T12:48:09Z" user="JediPro" uid="466638">
+  <nd ref="1424351307"/>
+  <nd ref="1424351293"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1216575505" visible="true" version="1" changeset="142769609" timestamp="2023-10-18T15:39:01Z" user="JediPro" uid="466638">
+  <nd ref="1424351309"/>
+  <nd ref="1424351313"/>
+  <nd ref="9709085128"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1216575506" visible="true" version="1" changeset="142769609" timestamp="2023-10-18T15:39:01Z" user="JediPro" uid="466638">
+  <nd ref="1424351293"/>
+  <nd ref="1424351309"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1259345629" visible="true" version="1" changeset="148416510" timestamp="2024-03-09T10:47:37Z" user="matirmaps" uid="19831062">
+  <nd ref="11708052572"/>
+  <nd ref="4830767498"/>
+  <nd ref="10094755000"/>
+  <tag k="highway" v="residential"/>
+  <tag k="oneway" v="no"/>
+ </way>
+ <way id="1275175176" visible="true" version="1" changeset="150375934" timestamp="2024-04-23T05:56:43Z" user="olarumankhan" uid="19619725">
+  <nd ref="1424351293"/>
+  <nd ref="3898410057"/>
+  <nd ref="4832393953"/>
+  <nd ref="4832393955"/>
+  <nd ref="4832393957"/>
+  <nd ref="4832393952"/>
+  <nd ref="6876720557"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <relation id="16494973" visible="true" version="12" changeset="174493842" timestamp="2025-11-11T05:51:27Z" user="kunalchhapre" uid="19795114">
+  <member type="way" ref="1215820812" role=""/>
+  <member type="way" ref="502034846" role=""/>
+  <member type="way" ref="568721263" role=""/>
+  <member type="way" ref="129335443" role=""/>
+  <member type="way" ref="1104587283" role=""/>
+  <member type="way" ref="639220784" role=""/>
+  <member type="way" ref="639220787" role=""/>
+  <member type="way" ref="322625911" role=""/>
+  <member type="way" ref="1098456246" role=""/>
+  <member type="way" ref="298803362" role=""/>
+  <member type="way" ref="129335465" role=""/>
+  <member type="way" ref="1102490641" role=""/>
+  <member type="way" ref="1102490642" role=""/>
+  <member type="way" ref="36718249" role=""/>
+  <member type="way" ref="1215820810" role=""/>
+  <member type="way" ref="1215820809" role=""/>
+  <member type="way" ref="978541522" role=""/>
+  <member type="way" ref="666611328" role=""/>
+  <member type="way" ref="335062421" role=""/>
+  <member type="way" ref="576132523" role=""/>
+  <member type="way" ref="1215820808" role=""/>
+  <member type="way" ref="1215820807" role=""/>
+  <member type="way" ref="1216486944" role=""/>
+  <member type="way" ref="1215822553" role=""/>
+  <member type="way" ref="1056614841" role=""/>
+  <member type="way" ref="129020217" role=""/>
+  <member type="way" ref="129041234" role=""/>
+  <member type="way" ref="129040925" role=""/>
+  <member type="way" ref="1449576999" role=""/>
+  <member type="way" ref="1449576998" role=""/>
+  <member type="way" ref="1276356939" role=""/>
+  <member type="way" ref="1215822559" role=""/>
+  <member type="way" ref="1215818940" role=""/>
+  <member type="way" ref="1215818939" role=""/>
+  <member type="way" ref="383450899" role=""/>
+  <member type="way" ref="1216496542" role=""/>
+  <member type="way" ref="383450898" role=""/>
+  <member type="way" ref="1216496547" role=""/>
+  <member type="way" ref="129040928" role=""/>
+  <member type="way" ref="1216575501" role=""/>
+  <member type="way" ref="129041165" role=""/>
+  <member type="way" ref="256539968" role=""/>
+  <member type="way" ref="256539969" role=""/>
+  <member type="way" ref="1216482058" role=""/>
+  <member type="way" ref="256539970" role=""/>
+  <member type="way" ref="1215820805" role=""/>
+  <member type="way" ref="733194482" role=""/>
+  <member type="way" ref="129142045" role=""/>
+  <member type="way" ref="1216830592" role=""/>
+  <member type="way" ref="129142034" role=""/>
+  <member type="way" ref="1216832807" role=""/>
+  <member type="way" ref="1015893478" role=""/>
+  <member type="way" ref="1015893477" role=""/>
+  <member type="way" ref="129142027" role=""/>
+  <member type="way" ref="1098484348" role=""/>
+  <member type="way" ref="1215703733" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1098484347" role=""/>
+  <member type="way" ref="1215703737" role=""/>
+  <member type="way" ref="1015893481" role=""/>
+  <member type="way" ref="129142031" role=""/>
+  <member type="way" ref="491250479" role=""/>
+  <member type="way" ref="1061786938" role=""/>
+  <member type="way" ref="1215011340" role=""/>
+  <member type="way" ref="1215011339" role=""/>
+  <member type="way" ref="129434089" role=""/>
+  <member type="way" ref="129434159" role=""/>
+  <member type="way" ref="129460475" role=""/>
+  <member type="way" ref="129460473" role=""/>
+  <member type="way" ref="1216226530" role=""/>
+  <member type="way" ref="1215818952" role=""/>
+  <member type="way" ref="1216226550" role=""/>
+  <member type="way" ref="1061964637" role=""/>
+  <member type="way" ref="1215055468" role=""/>
+  <member type="way" ref="1215055467" role=""/>
+  <member type="way" ref="129553458" role=""/>
+  <member type="way" ref="129553421" role=""/>
+  <member type="way" ref="1215055465" role=""/>
+  <member type="way" ref="129464030" role=""/>
+  <member type="way" ref="129545124" role=""/>
+  <member type="way" ref="129545135" role=""/>
+  <member type="way" ref="575407553" role=""/>
+  <member type="way" ref="575407552" role=""/>
+  <member type="way" ref="1215057723" role=""/>
+  <member type="way" ref="1061496838" role=""/>
+  <member type="way" ref="1061496839" role=""/>
+  <member type="way" ref="129476883" role=""/>
+  <member type="way" ref="1213999490" role=""/>
+  <member type="way" ref="1213771364" role=""/>
+  <member type="way" ref="1213766509" role=""/>
+  <member type="way" ref="1215055463" role=""/>
+  <member type="way" ref="129774358" role=""/>
+  <member type="way" ref="129774385" role=""/>
+  <tag k="from" v="Kharar"/>
+  <tag k="interval" v="01:00:00"/>
+  <tag k="name" v="Bus 20A: Kharar =&gt; ISBT-17"/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="05:40 - 20:50"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="20A"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="ISBT-17"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16494974" visible="true" version="16" changeset="174493842" timestamp="2025-11-11T05:51:27Z" user="kunalchhapre" uid="19795114">
+  <member type="way" ref="1215055460" role=""/>
+  <member type="way" ref="1215055462" role=""/>
+  <member type="way" ref="1213766508" role=""/>
+  <member type="way" ref="1213771366" role=""/>
+  <member type="way" ref="1213999488" role=""/>
+  <member type="way" ref="1214001331" role=""/>
+  <member type="way" ref="1214982439" role=""/>
+  <member type="way" ref="1061964633" role=""/>
+  <member type="way" ref="129464032" role=""/>
+  <member type="way" ref="1062538286" role=""/>
+  <member type="way" ref="129553460" role=""/>
+  <member type="way" ref="1118578767" role=""/>
+  <member type="way" ref="1215046473" role=""/>
+  <member type="way" ref="1062534093" role=""/>
+  <member type="way" ref="1062534094" role=""/>
+  <member type="way" ref="1062534095" role=""/>
+  <member type="way" ref="1062534091" role=""/>
+  <member type="way" ref="1061964639" role=""/>
+  <member type="way" ref="1216226549" role=""/>
+  <member type="way" ref="129460522" role=""/>
+  <member type="way" ref="1216226531" role=""/>
+  <member type="way" ref="129460471" role=""/>
+  <member type="way" ref="129460474" role=""/>
+  <member type="way" ref="1215818948" role=""/>
+  <member type="way" ref="129434088" role=""/>
+  <member type="way" ref="1214989901" role=""/>
+  <member type="way" ref="1061502791" role=""/>
+  <member type="way" ref="1061502793" role=""/>
+  <member type="way" ref="1061502792" role=""/>
+  <member type="way" ref="1061502789" role=""/>
+  <member type="way" ref="1229469102" role=""/>
+  <member type="way" ref="1229469094" role=""/>
+  <member type="way" ref="1229469093" role=""/>
+  <member type="way" ref="1229469097" role=""/>
+  <member type="way" ref="1229469096" role=""/>
+  <member type="way" ref="129020405" role=""/>
+  <member type="way" ref="1215818945" role=""/>
+  <member type="way" ref="129142038" role=""/>
+  <member type="way" ref="1215820804" role=""/>
+  <member type="way" ref="129142045" role=""/>
+  <member type="way" ref="1216830592" role=""/>
+  <member type="way" ref="129142034" role=""/>
+  <member type="way" ref="1216832807" role=""/>
+  <member type="way" ref="1015893478" role=""/>
+  <member type="way" ref="1015893477" role=""/>
+  <member type="way" ref="129142027" role=""/>
+  <member type="way" ref="1098484348" role=""/>
+  <member type="way" ref="1215703733" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1098484347" role=""/>
+  <member type="way" ref="1215703737" role=""/>
+  <member type="way" ref="1015893481" role=""/>
+  <member type="way" ref="1015893480" role=""/>
+  <member type="way" ref="1215818945" role=""/>
+  <member type="way" ref="129142182" role=""/>
+  <member type="way" ref="1216465616" role=""/>
+  <member type="way" ref="336605616" role=""/>
+  <member type="way" ref="1216832810" role=""/>
+  <member type="way" ref="129142209" role=""/>
+  <member type="way" ref="129142076" role=""/>
+  <member type="way" ref="129130557" role=""/>
+  <member type="way" ref="129041233" role=""/>
+  <member type="way" ref="1215822561" role=""/>
+  <member type="way" ref="1215818944" role=""/>
+  <member type="way" ref="383450897" role=""/>
+  <member type="way" ref="1103407443" role=""/>
+  <member type="way" ref="1276356939" role=""/>
+  <member type="way" ref="1449576998" role=""/>
+  <member type="way" ref="1449576999" role=""/>
+  <member type="way" ref="129040925" role=""/>
+  <member type="way" ref="1215822558" role=""/>
+  <member type="way" ref="1275227715" role=""/>
+  <member type="way" ref="576509526" role=""/>
+  <member type="way" ref="1216496541" role=""/>
+  <member type="way" ref="1216575506" role=""/>
+  <member type="way" ref="129020044" role=""/>
+  <member type="way" ref="1216486943" role=""/>
+  <member type="way" ref="1215818938" role=""/>
+  <member type="way" ref="335062421" role=""/>
+  <member type="way" ref="36812312" role=""/>
+  <member type="way" ref="1215818936" role=""/>
+  <member type="way" ref="978541540" role=""/>
+  <member type="way" ref="36718249" role=""/>
+  <member type="way" ref="1102490642" role=""/>
+  <member type="way" ref="1102490641" role=""/>
+  <member type="way" ref="129335465" role=""/>
+  <member type="way" ref="298803362" role=""/>
+  <member type="way" ref="1098456245" role=""/>
+  <member type="way" ref="1216839138" role=""/>
+  <member type="way" ref="1215818935" role=""/>
+  <member type="way" ref="375252503" role=""/>
+  <member type="way" ref="639220789" role=""/>
+  <member type="way" ref="639220788" role=""/>
+  <member type="way" ref="1104587282" role=""/>
+  <member type="way" ref="336852294" role=""/>
+  <member type="way" ref="336852291" role=""/>
+  <member type="way" ref="1216415336" role=""/>
+  <tag k="from" v="ISBT-17"/>
+  <tag k="interval" v="00:60:00"/>
+  <tag k="name" v="Bus 20A: ISBT-17 =&gt; Kharar"/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="05:40 - 20:50"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="20A"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Kharar"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16514100" visible="true" version="8" changeset="163039465" timestamp="2025-02-28T07:23:17Z" user="ompatekar" uid="16275581">
+  <member type="way" ref="1216482065" role=""/>
+  <member type="way" ref="375252523" role=""/>
+  <member type="way" ref="375252518" role=""/>
+  <member type="way" ref="501699860" role=""/>
+  <member type="way" ref="1363516706" role=""/>
+  <member type="way" ref="1101664487" role=""/>
+  <member type="way" ref="775963817" role=""/>
+  <member type="way" ref="1101664488" role=""/>
+  <member type="way" ref="1101684901" role=""/>
+  <member type="way" ref="1101684902" role=""/>
+  <member type="way" ref="1101688719" role=""/>
+  <member type="way" ref="771660552" role=""/>
+  <member type="way" ref="771660838" role=""/>
+  <member type="way" ref="375252539" role=""/>
+  <member type="way" ref="335063695" role=""/>
+  <member type="way" ref="1216599716" role=""/>
+  <member type="way" ref="1102518139" role=""/>
+  <member type="way" ref="1086994122" role=""/>
+  <member type="way" ref="1216599715" role=""/>
+  <member type="way" ref="1215094077" role=""/>
+  <member type="way" ref="1216482062" role=""/>
+  <member type="way" ref="1086994121" role=""/>
+  <member type="way" ref="129020182" role=""/>
+  <member type="way" ref="1215094076" role=""/>
+  <member type="way" ref="1216575507" role=""/>
+  <member type="way" ref="1215822554" role=""/>
+  <member type="way" ref="1216575506" role=""/>
+  <member type="way" ref="129020044" role=""/>
+  <member type="way" ref="1216486943" role=""/>
+  <member type="way" ref="1215820806" role=""/>
+  <member type="way" ref="129020472" role=""/>
+  <member type="way" ref="491268602" role=""/>
+  <member type="way" ref="383450899" role=""/>
+  <member type="way" ref="1216496542" role=""/>
+  <member type="way" ref="383450898" role=""/>
+  <member type="way" ref="1216496547" role=""/>
+  <member type="way" ref="129040928" role=""/>
+  <member type="way" ref="1216575501" role=""/>
+  <member type="way" ref="129041165" role=""/>
+  <member type="way" ref="256539968" role=""/>
+  <member type="way" ref="256539969" role=""/>
+  <member type="way" ref="1216482058" role=""/>
+  <member type="way" ref="256539970" role=""/>
+  <member type="way" ref="1215820805" role=""/>
+  <member type="way" ref="733194482" role=""/>
+  <member type="way" ref="129142045" role=""/>
+  <member type="way" ref="1216830592" role=""/>
+  <member type="way" ref="129142034" role=""/>
+  <member type="way" ref="1216832807" role=""/>
+  <member type="way" ref="1015893478" role=""/>
+  <member type="way" ref="1015893477" role=""/>
+  <member type="way" ref="129142027" role=""/>
+  <member type="way" ref="1098484348" role=""/>
+  <member type="way" ref="1215703733" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1215703738" role=""/>
+  <member type="way" ref="690007414" role=""/>
+  <member type="way" ref="1214019782" role=""/>
+  <member type="way" ref="1061835063" role=""/>
+  <member type="way" ref="1106774222" role=""/>
+  <member type="way" ref="1214982461" role=""/>
+  <member type="way" ref="129345447" role=""/>
+  <member type="way" ref="1214019760" role=""/>
+  <member type="way" ref="129345450" role=""/>
+  <member type="way" ref="129241524" role=""/>
+  <member type="way" ref="1214982459" role=""/>
+  <member type="way" ref="1215711008" role=""/>
+  <member type="way" ref="129335457" role=""/>
+  <member type="way" ref="1216411940" role=""/>
+  <member type="way" ref="129335450" role=""/>
+  <member type="way" ref="1061472515" role=""/>
+  <member type="way" ref="129473459" role=""/>
+  <member type="way" ref="1215367358" role=""/>
+  <member type="way" ref="1216218458" role=""/>
+  <member type="way" ref="1216218459" role=""/>
+  <member type="way" ref="129473465" role=""/>
+  <member type="way" ref="1061472516" role=""/>
+  <member type="way" ref="129473767" role=""/>
+  <member type="way" ref="1215383018" role=""/>
+  <member type="way" ref="1061496836" role=""/>
+  <member type="way" ref="129473453" role=""/>
+  <member type="way" ref="1215046475" role=""/>
+  <member type="way" ref="1061496837" role=""/>
+  <member type="way" ref="1061496839" role=""/>
+  <member type="way" ref="129476883" role=""/>
+  <member type="way" ref="1213999490" role=""/>
+  <member type="way" ref="1213771364" role=""/>
+  <member type="way" ref="1213766509" role=""/>
+  <member type="way" ref="1215055463" role=""/>
+  <member type="way" ref="129774358" role=""/>
+  <member type="way" ref="129774385" role=""/>
+  <member type="way" ref="1215055460" role=""/>
+  <member type="way" ref="1215055462" role=""/>
+  <member type="way" ref="1213766508" role=""/>
+  <member type="way" ref="1213771366" role=""/>
+  <member type="way" ref="1213999488" role=""/>
+  <member type="way" ref="1214001331" role=""/>
+  <member type="way" ref="1214982439" role=""/>
+  <member type="way" ref="129545075" role=""/>
+  <member type="way" ref="1061496845" role=""/>
+  <member type="way" ref="129545135" role=""/>
+  <member type="way" ref="575407553" role=""/>
+  <member type="way" ref="575407552" role=""/>
+  <member type="way" ref="1215057723" role=""/>
+  <member type="way" ref="1061496838" role=""/>
+  <member type="way" ref="1061496839" role=""/>
+  <member type="way" ref="129476883" role=""/>
+  <member type="way" ref="1213999490" role=""/>
+  <member type="way" ref="129720600" role=""/>
+  <member type="way" ref="1213771363" role=""/>
+  <member type="way" ref="129720612" role=""/>
+  <member type="way" ref="129777121" role=""/>
+  <member type="way" ref="129782393" role=""/>
+  <member type="way" ref="1035051762" role=""/>
+  <member type="way" ref="129782395" role=""/>
+  <member type="way" ref="1213999500" role=""/>
+  <member type="way" ref="1214001328" role=""/>
+  <member type="way" ref="1214019779" role=""/>
+  <member type="way" ref="129777127" role=""/>
+  <member type="way" ref="1213996172" role=""/>
+  <member type="way" ref="1037512294" role=""/>
+  <member type="way" ref="1037512293" role=""/>
+  <member type="way" ref="1213994991" role=""/>
+  <member type="way" ref="129777142" role=""/>
+  <member type="way" ref="129777141" role=""/>
+  <member type="way" ref="1216185443" role=""/>
+  <member type="way" ref="1035051763" role=""/>
+  <member type="way" ref="1214001329" role=""/>
+  <member type="way" ref="1035051764" role=""/>
+  <member type="way" ref="1035051765" role=""/>
+  <member type="way" ref="129777124" role=""/>
+  <member type="way" ref="129777116" role=""/>
+  <member type="way" ref="575452153" role=""/>
+  <member type="way" ref="1079433846" role=""/>
+  <tag k="from" v="Jheurherri"/>
+  <tag k="interval" v="01:00:00"/>
+  <tag k="name" v="Bus 38A: Jheurherri =&gt; P.G.I."/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="08:00 - 16:00"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="38A"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="P.G.I."/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16514101" visible="true" version="5" changeset="157193910" timestamp="2024-09-28T03:46:03Z" user="sahilister" uid="11840981">
+  <member type="way" ref="129777118" role=""/>
+  <member type="way" ref="1213994994" role=""/>
+  <member type="way" ref="129777140" role=""/>
+  <member type="way" ref="1213996171" role=""/>
+  <member type="way" ref="129777142" role=""/>
+  <member type="way" ref="129777122" role=""/>
+  <member type="way" ref="1213994990" role=""/>
+  <member type="way" ref="129777132" role=""/>
+  <member type="way" ref="1035048461" role=""/>
+  <member type="way" ref="1214982441" role=""/>
+  <member type="way" ref="129782404" role=""/>
+  <member type="way" ref="1214982440" role=""/>
+  <member type="way" ref="1042613918" role=""/>
+  <member type="way" ref="1042613919" role=""/>
+  <member type="way" ref="1042613920" role=""/>
+  <member type="way" ref="129777120" role=""/>
+  <member type="way" ref="129782392" role=""/>
+  <member type="way" ref="129782394" role=""/>
+  <member type="way" ref="1213996176" role=""/>
+  <member type="way" ref="1035053138" role=""/>
+  <member type="way" ref="1215011334" role=""/>
+  <member type="way" ref="1213994985" role=""/>
+  <member type="way" ref="1035053139" role=""/>
+  <member type="way" ref="1035053137" role=""/>
+  <member type="way" ref="1213766516" role=""/>
+  <member type="way" ref="1213766515" role=""/>
+  <member type="way" ref="129720599" role=""/>
+  <member type="way" ref="1213766509" role=""/>
+  <member type="way" ref="1215055463" role=""/>
+  <member type="way" ref="129774358" role=""/>
+  <member type="way" ref="129774385" role=""/>
+  <member type="way" ref="1215055460" role=""/>
+  <member type="way" ref="1215055462" role=""/>
+  <member type="way" ref="1213766508" role=""/>
+  <member type="way" ref="1213771366" role=""/>
+  <member type="way" ref="1213999488" role=""/>
+  <member type="way" ref="1214001331" role=""/>
+  <member type="way" ref="1214982439" role=""/>
+  <member type="way" ref="129545075" role=""/>
+  <member type="way" ref="1061496845" role=""/>
+  <member type="way" ref="129545135" role=""/>
+  <member type="way" ref="575407553" role=""/>
+  <member type="way" ref="575407552" role=""/>
+  <member type="way" ref="1215057723" role=""/>
+  <member type="way" ref="129473456" role=""/>
+  <member type="way" ref="1215057722" role=""/>
+  <member type="way" ref="1061496853" role=""/>
+  <member type="way" ref="1215814534" role=""/>
+  <member type="way" ref="1215102015" role=""/>
+  <member type="way" ref="1215383017" role=""/>
+  <member type="way" ref="1061472514" role=""/>
+  <member type="way" ref="129473464" role=""/>
+  <member type="way" ref="129473513" role=""/>
+  <member type="way" ref="129473458" role=""/>
+  <member type="way" ref="1215383014" role=""/>
+  <member type="way" ref="1215367359" role=""/>
+  <member type="way" ref="1215711007" role=""/>
+  <member type="way" ref="129335455" role=""/>
+  <member type="way" ref="1215710988" role=""/>
+  <member type="way" ref="129345449" role=""/>
+  <member type="way" ref="1214019760" role=""/>
+  <member type="way" ref="129345494" role=""/>
+  <member type="way" ref="574281081" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1098484347" role=""/>
+  <member type="way" ref="1215703737" role=""/>
+  <member type="way" ref="1015893481" role=""/>
+  <member type="way" ref="1015893480" role=""/>
+  <member type="way" ref="1215818945" role=""/>
+  <member type="way" ref="129142182" role=""/>
+  <member type="way" ref="1216465616" role=""/>
+  <member type="way" ref="336605616" role=""/>
+  <member type="way" ref="1216832810" role=""/>
+  <member type="way" ref="129142209" role=""/>
+  <member type="way" ref="129142076" role=""/>
+  <member type="way" ref="129130557" role=""/>
+  <member type="way" ref="129041233" role=""/>
+  <member type="way" ref="1215822561" role=""/>
+  <member type="way" ref="1215818944" role=""/>
+  <member type="way" ref="383450897" role=""/>
+  <member type="way" ref="1215822560" role=""/>
+  <member type="way" ref="1215822550" role=""/>
+  <member type="way" ref="1215818940" role=""/>
+  <member type="way" ref="129020029" role=""/>
+  <member type="way" ref="491268603" role=""/>
+  <member type="way" ref="386348783" role=""/>
+  <member type="way" ref="1215822553" role=""/>
+  <member type="way" ref="1216496540" role=""/>
+  <member type="way" ref="1216496539" role=""/>
+  <member type="way" ref="336665395" role=""/>
+  <member type="way" ref="1215089860" role=""/>
+  <member type="way" ref="129020120" role=""/>
+  <member type="way" ref="335063704" role=""/>
+  <member type="way" ref="380714594" role=""/>
+  <member type="way" ref="1215089859" role=""/>
+  <member type="way" ref="1216465607" role=""/>
+  <member type="way" ref="1102518138" role=""/>
+  <member type="way" ref="1102518140" role=""/>
+  <member type="way" ref="1216599718" role=""/>
+  <member type="way" ref="495585029" role=""/>
+  <member type="way" ref="375252533" role=""/>
+  <member type="way" ref="375252519" role=""/>
+  <member type="way" ref="771660839" role=""/>
+  <member type="way" ref="1101688720" role=""/>
+  <member type="way" ref="1101684900" role=""/>
+  <member type="way" ref="1101684899" role=""/>
+  <member type="way" ref="771660554" role=""/>
+  <member type="way" ref="492277879" role=""/>
+  <member type="way" ref="1101664486" role=""/>
+  <member type="way" ref="775963818" role=""/>
+  <member type="way" ref="795168586" role=""/>
+  <member type="way" ref="375252528" role=""/>
+  <member type="way" ref="375252517" role=""/>
+  <tag k="from" v="P.G.I."/>
+  <tag k="interval" v="01:00:00"/>
+  <tag k="name" v="Bus 38A: P.G.I. =&gt;Jheurherri"/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="08:00 - 16:00"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="38A"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Jheurherri"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16514262" visible="true" version="7" changeset="174493842" timestamp="2025-11-11T05:51:27Z" user="kunalchhapre" uid="19795114">
+  <member type="way" ref="129777118" role=""/>
+  <member type="way" ref="1213994994" role=""/>
+  <member type="way" ref="129777140" role=""/>
+  <member type="way" ref="1213996171" role=""/>
+  <member type="way" ref="129777142" role=""/>
+  <member type="way" ref="129777122" role=""/>
+  <member type="way" ref="1213994990" role=""/>
+  <member type="way" ref="129777132" role=""/>
+  <member type="way" ref="1035048461" role=""/>
+  <member type="way" ref="1214982441" role=""/>
+  <member type="way" ref="129782404" role=""/>
+  <member type="way" ref="1214982440" role=""/>
+  <member type="way" ref="1042613918" role=""/>
+  <member type="way" ref="1042613919" role=""/>
+  <member type="way" ref="1042613920" role=""/>
+  <member type="way" ref="129777120" role=""/>
+  <member type="way" ref="129782392" role=""/>
+  <member type="way" ref="129782394" role=""/>
+  <member type="way" ref="1213996176" role=""/>
+  <member type="way" ref="1035053138" role=""/>
+  <member type="way" ref="1215011334" role=""/>
+  <member type="way" ref="1213994985" role=""/>
+  <member type="way" ref="1035053139" role=""/>
+  <member type="way" ref="1035053137" role=""/>
+  <member type="way" ref="1213766516" role=""/>
+  <member type="way" ref="1213766515" role=""/>
+  <member type="way" ref="129720599" role=""/>
+  <member type="way" ref="1213766509" role=""/>
+  <member type="way" ref="1215055463" role=""/>
+  <member type="way" ref="129774358" role=""/>
+  <member type="way" ref="129774385" role=""/>
+  <member type="way" ref="1215055460" role=""/>
+  <member type="way" ref="1215055462" role=""/>
+  <member type="way" ref="1213766508" role=""/>
+  <member type="way" ref="1213771366" role=""/>
+  <member type="way" ref="1213999488" role=""/>
+  <member type="way" ref="1214001331" role=""/>
+  <member type="way" ref="1214982439" role=""/>
+  <member type="way" ref="129545075" role=""/>
+  <member type="way" ref="1061496845" role=""/>
+  <member type="way" ref="129545135" role=""/>
+  <member type="way" ref="575407553" role=""/>
+  <member type="way" ref="575407552" role=""/>
+  <member type="way" ref="1215057723" role=""/>
+  <member type="way" ref="129473456" role=""/>
+  <member type="way" ref="1215057722" role=""/>
+  <member type="way" ref="1061496853" role=""/>
+  <member type="way" ref="1215814534" role=""/>
+  <member type="way" ref="1215102015" role=""/>
+  <member type="way" ref="1215383017" role=""/>
+  <member type="way" ref="1061472514" role=""/>
+  <member type="way" ref="129473464" role=""/>
+  <member type="way" ref="129473513" role=""/>
+  <member type="way" ref="129473458" role=""/>
+  <member type="way" ref="1215383014" role=""/>
+  <member type="way" ref="1215367359" role=""/>
+  <member type="way" ref="1215711007" role=""/>
+  <member type="way" ref="129335455" role=""/>
+  <member type="way" ref="1215710988" role=""/>
+  <member type="way" ref="129345449" role=""/>
+  <member type="way" ref="1214019760" role=""/>
+  <member type="way" ref="129345494" role=""/>
+  <member type="way" ref="574281081" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1098484347" role=""/>
+  <member type="way" ref="1215703737" role=""/>
+  <member type="way" ref="1015893481" role=""/>
+  <member type="way" ref="1015893480" role=""/>
+  <member type="way" ref="1215818945" role=""/>
+  <member type="way" ref="129142182" role=""/>
+  <member type="way" ref="1216465616" role=""/>
+  <member type="way" ref="336605616" role=""/>
+  <member type="way" ref="1216832810" role=""/>
+  <member type="way" ref="129142209" role=""/>
+  <member type="way" ref="129142076" role=""/>
+  <member type="way" ref="129130557" role=""/>
+  <member type="way" ref="129041233" role=""/>
+  <member type="way" ref="1215822561" role=""/>
+  <member type="way" ref="1215818944" role=""/>
+  <member type="way" ref="1215818943" role=""/>
+  <member type="way" ref="1216496547" role=""/>
+  <member type="way" ref="129041082" role=""/>
+  <member type="way" ref="409302057" role=""/>
+  <member type="way" ref="502070672" role=""/>
+  <member type="way" ref="129126240" role=""/>
+  <member type="way" ref="1216496542" role=""/>
+  <member type="way" ref="1215818941" role=""/>
+  <member type="way" ref="1215822550" role=""/>
+  <member type="way" ref="1215822559" role=""/>
+  <member type="way" ref="1276356939" role=""/>
+  <member type="way" ref="1449576998" role=""/>
+  <member type="way" ref="1449576999" role=""/>
+  <member type="way" ref="129040925" role=""/>
+  <member type="way" ref="1215822558" role=""/>
+  <member type="way" ref="1275227715" role=""/>
+  <member type="way" ref="576509526" role=""/>
+  <member type="way" ref="1216496539" role=""/>
+  <member type="way" ref="337974342" role=""/>
+  <member type="way" ref="1216496536" role=""/>
+  <member type="way" ref="1216496537" role=""/>
+  <member type="way" ref="129020477" role=""/>
+  <member type="way" ref="129020142" role=""/>
+  <member type="way" ref="129020364" role=""/>
+  <member type="way" ref="129029659" role=""/>
+  <member type="way" ref="129029639" role=""/>
+  <member type="way" ref="129029756" role=""/>
+  <member type="way" ref="380714600" role=""/>
+  <member type="way" ref="1216681392" role=""/>
+  <member type="way" ref="129441996" role=""/>
+  <member type="way" ref="1216496531" role=""/>
+  <tag k="from" v="P.G.I."/>
+  <tag k="interval" v="00:15:00"/>
+  <tag k="name" v="Bus 39: P.G.I. =&gt; Mohali Phase-11"/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="05:15 - 21:20"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="39"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Jheurherri"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16516440" visible="true" version="7" changeset="174493842" timestamp="2025-11-11T05:51:27Z" user="kunalchhapre" uid="19795114">
+  <member type="way" ref="1044480685" role=""/>
+  <member type="way" ref="380714771" role=""/>
+  <member type="way" ref="1216496533" role=""/>
+  <member type="way" ref="129029756" role=""/>
+  <member type="way" ref="129029639" role=""/>
+  <member type="way" ref="129029659" role=""/>
+  <member type="way" ref="129020364" role=""/>
+  <member type="way" ref="129020142" role=""/>
+  <member type="way" ref="129020477" role=""/>
+  <member type="way" ref="1216575508" role=""/>
+  <member type="way" ref="1275162162" role=""/>
+  <member type="way" ref="1215089861" role=""/>
+  <member type="way" ref="1216575507" role=""/>
+  <member type="way" ref="1215822554" role=""/>
+  <member type="way" ref="1216575506" role=""/>
+  <member type="way" ref="1216575505" role=""/>
+  <member type="way" ref="129020217" role=""/>
+  <member type="way" ref="129041234" role=""/>
+  <member type="way" ref="129040925" role=""/>
+  <member type="way" ref="1449576999" role=""/>
+  <member type="way" ref="1449576998" role=""/>
+  <member type="way" ref="1276356939" role=""/>
+  <member type="way" ref="1215822559" role=""/>
+  <member type="way" ref="1215818940" role=""/>
+  <member type="way" ref="1215818939" role=""/>
+  <member type="way" ref="383448410" role=""/>
+  <member type="way" ref="1216575503" role=""/>
+  <member type="way" ref="383448411" role=""/>
+  <member type="way" ref="1216832808" role=""/>
+  <member type="way" ref="502070676" role=""/>
+  <member type="way" ref="1216830589" role=""/>
+  <member type="way" ref="129041114" role=""/>
+  <member type="way" ref="1216575501" role=""/>
+  <member type="way" ref="129041165" role=""/>
+  <member type="way" ref="256539968" role=""/>
+  <member type="way" ref="256539969" role=""/>
+  <member type="way" ref="1216482058" role=""/>
+  <member type="way" ref="256539970" role=""/>
+  <member type="way" ref="1215820805" role=""/>
+  <member type="way" ref="733194482" role=""/>
+  <member type="way" ref="129142045" role=""/>
+  <member type="way" ref="1216830592" role=""/>
+  <member type="way" ref="129142034" role=""/>
+  <member type="way" ref="1216832807" role=""/>
+  <member type="way" ref="1015893478" role=""/>
+  <member type="way" ref="1015893477" role=""/>
+  <member type="way" ref="129142027" role=""/>
+  <member type="way" ref="1098484348" role=""/>
+  <member type="way" ref="1215703733" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1215703738" role=""/>
+  <member type="way" ref="690007414" role=""/>
+  <member type="way" ref="1214019782" role=""/>
+  <member type="way" ref="1061835063" role=""/>
+  <member type="way" ref="1106774222" role=""/>
+  <member type="way" ref="1214982461" role=""/>
+  <member type="way" ref="129345447" role=""/>
+  <member type="way" ref="1214019760" role=""/>
+  <member type="way" ref="129345450" role=""/>
+  <member type="way" ref="129241524" role=""/>
+  <member type="way" ref="1214982459" role=""/>
+  <member type="way" ref="1215711008" role=""/>
+  <member type="way" ref="129335457" role=""/>
+  <member type="way" ref="1216411940" role=""/>
+  <member type="way" ref="129335450" role=""/>
+  <member type="way" ref="1061472515" role=""/>
+  <member type="way" ref="129473459" role=""/>
+  <member type="way" ref="1215367358" role=""/>
+  <member type="way" ref="1216218458" role=""/>
+  <member type="way" ref="1216218459" role=""/>
+  <member type="way" ref="129473465" role=""/>
+  <member type="way" ref="1061472516" role=""/>
+  <member type="way" ref="129473767" role=""/>
+  <member type="way" ref="1215383018" role=""/>
+  <member type="way" ref="1061496836" role=""/>
+  <member type="way" ref="129473453" role=""/>
+  <member type="way" ref="1215046475" role=""/>
+  <member type="way" ref="1061496837" role=""/>
+  <member type="way" ref="1061496839" role=""/>
+  <member type="way" ref="129476883" role=""/>
+  <member type="way" ref="1213999490" role=""/>
+  <member type="way" ref="1213771364" role=""/>
+  <member type="way" ref="1213766509" role=""/>
+  <member type="way" ref="1215055463" role=""/>
+  <member type="way" ref="129774358" role=""/>
+  <member type="way" ref="129774385" role=""/>
+  <member type="way" ref="1215055460" role=""/>
+  <member type="way" ref="1215055462" role=""/>
+  <member type="way" ref="1213766508" role=""/>
+  <member type="way" ref="1213771366" role=""/>
+  <member type="way" ref="1213999488" role=""/>
+  <member type="way" ref="1214001331" role=""/>
+  <member type="way" ref="1214982439" role=""/>
+  <member type="way" ref="129545075" role=""/>
+  <member type="way" ref="1061496845" role=""/>
+  <member type="way" ref="129545135" role=""/>
+  <member type="way" ref="575407553" role=""/>
+  <member type="way" ref="575407552" role=""/>
+  <member type="way" ref="1215057723" role=""/>
+  <member type="way" ref="1061496838" role=""/>
+  <member type="way" ref="1061496839" role=""/>
+  <member type="way" ref="129476883" role=""/>
+  <member type="way" ref="1213999490" role=""/>
+  <member type="way" ref="129720600" role=""/>
+  <member type="way" ref="1213771363" role=""/>
+  <member type="way" ref="129720612" role=""/>
+  <member type="way" ref="129777121" role=""/>
+  <member type="way" ref="129782393" role=""/>
+  <member type="way" ref="1035051762" role=""/>
+  <member type="way" ref="129782395" role=""/>
+  <member type="way" ref="1213999500" role=""/>
+  <member type="way" ref="1214001328" role=""/>
+  <member type="way" ref="1214019779" role=""/>
+  <member type="way" ref="129777127" role=""/>
+  <member type="way" ref="1213996172" role=""/>
+  <member type="way" ref="1037512294" role=""/>
+  <member type="way" ref="1037512293" role=""/>
+  <member type="way" ref="1213994991" role=""/>
+  <member type="way" ref="129777142" role=""/>
+  <member type="way" ref="129777141" role=""/>
+  <member type="way" ref="1216185443" role=""/>
+  <member type="way" ref="1035051763" role=""/>
+  <member type="way" ref="1214001329" role=""/>
+  <member type="way" ref="1035051764" role=""/>
+  <member type="way" ref="1035051765" role=""/>
+  <member type="way" ref="129777124" role=""/>
+  <member type="way" ref="129777116" role=""/>
+  <member type="way" ref="575452153" role=""/>
+  <member type="way" ref="1079433846" role=""/>
+  <tag k="from" v="Jheurherri"/>
+  <tag k="interval" v="00:15:00"/>
+  <tag k="name" v="Bus 39: Mohali Phase-11 =&gt; P.G.I."/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="05:15 - 21:20"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="39"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="P.G.I."/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16522634" visible="true" version="15" changeset="174494772" timestamp="2025-11-11T06:26:19Z" user="kunalchhapre" uid="19795114">
+  <member type="way" ref="1216293797" role=""/>
+  <member type="way" ref="1077625283" role=""/>
+  <member type="way" ref="1216293796" role=""/>
+  <member type="way" ref="187921960" role=""/>
+  <member type="way" ref="187921978" role=""/>
+  <member type="way" ref="490809974" role=""/>
+  <member type="way" ref="187921933" role=""/>
+  <member type="way" ref="1286995302" role=""/>
+  <member type="way" ref="1286995303" role=""/>
+  <member type="way" ref="1331540515" role=""/>
+  <member type="way" ref="187921971" role=""/>
+  <member type="way" ref="1449584175" role=""/>
+  <member type="way" ref="1449584174" role=""/>
+  <member type="way" ref="1250674416" role=""/>
+  <member type="way" ref="382655882" role=""/>
+  <member type="way" ref="1216583329" role=""/>
+  <member type="way" ref="237303776" role=""/>
+  <member type="way" ref="1067767312" role=""/>
+  <member type="way" ref="1216595785" role=""/>
+  <member type="way" ref="187921893" role=""/>
+  <member type="way" ref="848576133" role=""/>
+  <member type="way" ref="1418578043" role=""/>
+  <member type="way" ref="1418578042" role=""/>
+  <member type="way" ref="1383296949" role=""/>
+  <member type="way" ref="1215710997" role=""/>
+  <member type="way" ref="237296252" role=""/>
+  <member type="way" ref="1215040822" role=""/>
+  <member type="way" ref="129450336" role=""/>
+  <member type="way" ref="129450329" role=""/>
+  <member type="way" ref="1215040821" role=""/>
+  <member type="way" ref="1216226536" role=""/>
+  <member type="way" ref="1215094082" role=""/>
+  <member type="way" ref="1216226535" role=""/>
+  <member type="way" ref="129450328" role=""/>
+  <member type="way" ref="129450469" role=""/>
+  <member type="way" ref="1216786484" role=""/>
+  <member type="way" ref="1215011330" role=""/>
+  <member type="way" ref="129450322" role=""/>
+  <member type="way" ref="129438327" role=""/>
+  <member type="way" ref="129438362" role=""/>
+  <member type="way" ref="1215011327" role=""/>
+  <member type="way" ref="1214989897" role=""/>
+  <member type="way" ref="129438259" role=""/>
+  <member type="way" ref="129438344" role=""/>
+  <member type="way" ref="129438280" role=""/>
+  <member type="way" ref="129438372" role=""/>
+  <member type="way" ref="129438275" role=""/>
+  <member type="way" ref="129438261" role=""/>
+  <member type="way" ref="1215011341" role=""/>
+  <member type="way" ref="491028868" role=""/>
+  <member type="way" ref="490912579" role=""/>
+  <member type="way" ref="129436631" role=""/>
+  <member type="way" ref="1061502790" role=""/>
+  <member type="way" ref="1215011339" role=""/>
+  <member type="way" ref="129434218" role=""/>
+  <member type="way" ref="1214989903" role=""/>
+  <member type="way" ref="129434210" role=""/>
+  <member type="way" ref="1214989904" role=""/>
+  <member type="way" ref="129434181" role=""/>
+  <member type="way" ref="129434105" role=""/>
+  <member type="way" ref="1214982433" role=""/>
+  <member type="way" ref="129345483" role=""/>
+  <member type="way" ref="1214982461" role=""/>
+  <member type="way" ref="129345447" role=""/>
+  <member type="way" ref="129345494" role=""/>
+  <member type="way" ref="574281081" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1098484347" role=""/>
+  <member type="way" ref="1215703737" role=""/>
+  <member type="way" ref="1015893481" role=""/>
+  <member type="way" ref="1015893480" role=""/>
+  <member type="way" ref="1215818945" role=""/>
+  <member type="way" ref="129142182" role=""/>
+  <member type="way" ref="491252145" role=""/>
+  <member type="way" ref="129142201" role=""/>
+  <member type="way" ref="1226421781" role=""/>
+  <member type="way" ref="1305942271" role=""/>
+  <member type="way" ref="1216830588" role=""/>
+  <member type="way" ref="1216465614" role=""/>
+  <member type="way" ref="1216832811" role=""/>
+  <member type="way" ref="1216681397" role=""/>
+  <member type="way" ref="576165780" role=""/>
+  <member type="way" ref="1316373964" role=""/>
+  <member type="way" ref="129040996" role=""/>
+  <member type="way" ref="576165781" role=""/>
+  <member type="way" ref="1275227715" role=""/>
+  <member type="way" ref="576509526" role=""/>
+  <member type="way" ref="1216496541" role=""/>
+  <member type="way" ref="1216575506" role=""/>
+  <member type="way" ref="129020044" role=""/>
+  <member type="way" ref="1216486943" role=""/>
+  <member type="way" ref="1215818938" role=""/>
+  <member type="way" ref="335062421" role=""/>
+  <member type="way" ref="36812312" role=""/>
+  <member type="way" ref="1215818936" role=""/>
+  <member type="way" ref="978541540" role=""/>
+  <member type="way" ref="36718249" role=""/>
+  <member type="way" ref="1102490642" role=""/>
+  <member type="way" ref="1102490641" role=""/>
+  <member type="way" ref="129335465" role=""/>
+  <member type="way" ref="298803362" role=""/>
+  <member type="way" ref="1098456245" role=""/>
+  <member type="way" ref="1216839138" role=""/>
+  <member type="way" ref="1215818935" role=""/>
+  <member type="way" ref="375252500" role=""/>
+  <tag k="from" v="Dera Bassi"/>
+  <tag k="interval" v="00:35:00"/>
+  <tag k="name" v="Bus 213: Dera Bassi =&gt; Landran"/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="07:35 - 16:05"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="213"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Landran"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="16522635" visible="true" version="16" changeset="174494772" timestamp="2025-11-11T06:26:19Z" user="kunalchhapre" uid="19795114">
+  <member type="way" ref="1098456246" role=""/>
+  <member type="way" ref="298803362" role=""/>
+  <member type="way" ref="129335465" role=""/>
+  <member type="way" ref="1102490641" role=""/>
+  <member type="way" ref="1102490642" role=""/>
+  <member type="way" ref="36718249" role=""/>
+  <member type="way" ref="1215820810" role=""/>
+  <member type="way" ref="1215820809" role=""/>
+  <member type="way" ref="978541522" role=""/>
+  <member type="way" ref="666611328" role=""/>
+  <member type="way" ref="335062421" role=""/>
+  <member type="way" ref="576132523" role=""/>
+  <member type="way" ref="1215820808" role=""/>
+  <member type="way" ref="1215820807" role=""/>
+  <member type="way" ref="1216486944" role=""/>
+  <member type="way" ref="1215822553" role=""/>
+  <member type="way" ref="1056614841" role=""/>
+  <member type="way" ref="129020217" role=""/>
+  <member type="way" ref="129041234" role=""/>
+  <member type="way" ref="1215822551" role=""/>
+  <member type="way" ref="129040996" role=""/>
+  <member type="way" ref="1316373964" role=""/>
+  <member type="way" ref="129041084" role=""/>
+  <member type="way" ref="129142066" role=""/>
+  <member type="way" ref="1216681387" role=""/>
+  <member type="way" ref="1305942271" role=""/>
+  <member type="way" ref="1226421781" role=""/>
+  <member type="way" ref="129142201" role=""/>
+  <member type="way" ref="1216482059" role=""/>
+  <member type="way" ref="256539970" role=""/>
+  <member type="way" ref="1215820805" role=""/>
+  <member type="way" ref="733194482" role=""/>
+  <member type="way" ref="129142045" role=""/>
+  <member type="way" ref="1216830592" role=""/>
+  <member type="way" ref="129142034" role=""/>
+  <member type="way" ref="1216832807" role=""/>
+  <member type="way" ref="1015893478" role=""/>
+  <member type="way" ref="1015893477" role=""/>
+  <member type="way" ref="129142027" role=""/>
+  <member type="way" ref="1098484348" role=""/>
+  <member type="way" ref="1215703733" role=""/>
+  <member type="way" ref="1214019759" role=""/>
+  <member type="way" ref="435781851" role=""/>
+  <member type="way" ref="574314674" role=""/>
+  <member type="way" ref="1215703738" role=""/>
+  <member type="way" ref="690007414" role=""/>
+  <member type="way" ref="1214019782" role=""/>
+  <member type="way" ref="1061835063" role=""/>
+  <member type="way" ref="1214982462" role=""/>
+  <member type="way" ref="1214989906" role=""/>
+  <member type="way" ref="1214989905" role=""/>
+  <member type="way" ref="129434117" role=""/>
+  <member type="way" ref="129434181" role=""/>
+  <member type="way" ref="1214989904" role=""/>
+  <member type="way" ref="129434210" role=""/>
+  <member type="way" ref="1214989903" role=""/>
+  <member type="way" ref="129434218" role=""/>
+  <member type="way" ref="1214989902" role=""/>
+  <member type="way" ref="1214989901" role=""/>
+  <member type="way" ref="1061502791" role=""/>
+  <member type="way" ref="129436631" role=""/>
+  <member type="way" ref="490912579" role=""/>
+  <member type="way" ref="490912580" role=""/>
+  <member type="way" ref="129438285" role=""/>
+  <member type="way" ref="129438272" role=""/>
+  <member type="way" ref="129438376" role=""/>
+  <member type="way" ref="129438305" role=""/>
+  <member type="way" ref="129438346" role=""/>
+  <member type="way" ref="1214989928" role=""/>
+  <member type="way" ref="1043817968" role=""/>
+  <member type="way" ref="129438361" role=""/>
+  <member type="way" ref="1214989926" role=""/>
+  <member type="way" ref="129450323" role=""/>
+  <member type="way" ref="129450324" role=""/>
+  <member type="way" ref="1216226533" role=""/>
+  <member type="way" ref="129450429" role=""/>
+  <member type="way" ref="1216226547" role=""/>
+  <member type="way" ref="1214989922" role=""/>
+  <member type="way" ref="1216226546" role=""/>
+  <member type="way" ref="704292792" role=""/>
+  <member type="way" ref="1216226545" role=""/>
+  <member type="way" ref="1215089855" role=""/>
+  <member type="way" ref="1215094083" role=""/>
+  <member type="way" ref="129450327" role=""/>
+  <member type="way" ref="1215710996" role=""/>
+  <member type="way" ref="1215033745" role=""/>
+  <member type="way" ref="1216226537" role=""/>
+  <member type="way" ref="1213999481" role=""/>
+  <member type="way" ref="1213999480" role=""/>
+  <member type="way" ref="1281144725" role=""/>
+  <member type="way" ref="391131406" role=""/>
+  <member type="way" ref="741796191" role=""/>
+  <member type="way" ref="675910709" role=""/>
+  <member type="way" ref="770232239" role=""/>
+  <member type="way" ref="1215711002" role=""/>
+  <member type="way" ref="1216188987" role=""/>
+  <member type="way" ref="1418578040" role=""/>
+  <member type="way" ref="1418578041" role=""/>
+  <member type="way" ref="631855061" role=""/>
+  <member type="way" ref="1216595784" role=""/>
+  <member type="way" ref="187921884" role=""/>
+  <member type="way" ref="1289557413" role=""/>
+  <member type="way" ref="237296251" role=""/>
+  <member type="way" ref="237303773" role=""/>
+  <member type="way" ref="237303772" role=""/>
+  <member type="way" ref="1261366876" role=""/>
+  <member type="way" ref="1275536293" role=""/>
+  <member type="way" ref="1278445413" role=""/>
+  <member type="way" ref="1449584176" role=""/>
+  <member type="way" ref="1449584177" role=""/>
+  <member type="way" ref="240460855" role=""/>
+  <member type="way" ref="1286995301" role=""/>
+  <member type="way" ref="1286995300" role=""/>
+  <member type="way" ref="187921938" role=""/>
+  <member type="way" ref="187921976" role=""/>
+  <member type="way" ref="490809971" role=""/>
+  <member type="way" ref="187921936" role=""/>
+  <member type="way" ref="1216293799" role=""/>
+  <member type="way" ref="1261546611" role=""/>
+  <member type="way" ref="1128370663" role=""/>
+  <member type="way" ref="1216293798" role=""/>
+  <tag k="from" v="Landran"/>
+  <tag k="interval" v="00:35:00"/>
+  <tag k="name" v="Bus 213: Landran =&gt; Dera Bassi"/>
+  <tag k="network" v="Chandigarh Transport Undertaking"/>
+  <tag k="network:short" v="CTU"/>
+  <tag k="network:wikidata" v="Q18111003"/>
+  <tag k="opening_hours" v="07:35 - 16:05"/>
+  <tag k="operator" v="Chandigarh Transport Undertaking"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="213"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Dera Bassi"/>
+  <tag k="type" v="route"/>
+ </relation>
+</osm>
