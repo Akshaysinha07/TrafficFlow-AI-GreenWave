@@ -1,13 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!-- generated on 2026-02-25T13:25:23.275256+05:30 by Eclipse SUMO GUI 1.26.0
--->
-
-<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
-
+<configuration>
     <input>
         <net-file value="osm.net.xml"/>
         <route-files value="osm.rou.xml"/>
     </input>
 
-</sumoConfiguration>
+    <time>
+        <begin value="0"/>
+        <end value="2000"/>
+    </time>
+</configuration>
